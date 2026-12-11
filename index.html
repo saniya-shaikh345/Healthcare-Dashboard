@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <aside class="sidebar">
+        <h2>Tech.Care</h2>
+
+        <ul>
+            <li>Overview</li>
+            <li>Patients</li>
+            <li>Schedule</li>
+            <li>Message</li>
+            <li>Transactions</li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+
+    <h1>Patients Dashboard</h1>
+
+    <div class="dashboard">
+
+        <!-- Left -->
+        <section class="patient-list">
+
+            <h2>Patients</h2>
+
+            <div id="patients"></div>
+
+        </section>
+
+        <!-- Center -->
+        <section class="center">
+
+            <div class="card">
+
+                <h2>Diagnosis History</h2>
+
+                <canvas id="bpChart"></canvas>
+
+            </div>
+
+            <div class="card">
+
+                <h2>Diagnostic List</h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Problem</th>
+
+                            <th>Description</th>
+
+                            <th>Status</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="diagnosticList">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Right -->
+
+ <section class="right">
+
+    <div class="card">
+
+        <img id="patientImage" width="120">
+
+        <h2 id="patientName"></h2>
+
+        <p><strong>Age:</strong> <span id="patientAge"></span></p>
+        <p><strong>Gender:</strong> <span id="patientGender"></span></p>
+        <p><strong>Date of Birth:</strong> <span id="patientDOB"></span></p>
+        <p><strong>Phone:</strong> <span id="patientPhone"></span></p>
+        <p><strong>Insurance:</strong> <span id="patientInsurance"></span></p>
+
+        <hr>
+
+        <h3>Vitals</h3>
+
+        <p><strong>Temperature:</strong> <span id="temperature"></span></p>
+        <p><strong>Heart Rate:</strong> <span id="heartRate"></span></p>
+        <p><strong>Respiratory Rate:</strong> <span id="respiratoryRate"></span></p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Lab Results</h2>
+
+        <ul id="labResults"></ul>
+
+    </div>
+
+</section>       
+
+    </div>
+
+</main>
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
